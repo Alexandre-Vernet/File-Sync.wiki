@@ -1,5 +1,6 @@
 Welcome to the File-Sync wiki!
 
+# API
 ## Routes list
 ```
 POST     C:\files
@@ -13,3 +14,26 @@ PUT      C:\users\:uid
 DELETE   C:\users\:uid
 POST     C:\notifications
 ```
+
+
+## Middleware
+URI '/files' and '/notifications' are protected with a JWT middleware.
+
+### File
+'/files'
+- POST '/' : Create a file in database
+- PUT '/:uid/:fileId' : Update a file (name, type, date, size or url)
+- DELETE '/:uid/:fileId' : Delete a file from database
+- POST '/deleteAll' : Delete all files for a user
+
+### Notification
+'/notifications'
+- POST '/' : Upload notifications endpoint to send notifications to user
+
+### User
+'/users'
+- POST '/' : Create a user in database
+- GET '/:uid' : Sign-in 
+- POST '/verify-email' : Send an email to user to verify his email
+- PUT '/:uid/' : Update a user (name, email, password)
+- DELETE '/:uid' : Delete a user from database
