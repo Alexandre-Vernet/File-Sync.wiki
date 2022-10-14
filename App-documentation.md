@@ -1,8 +1,11 @@
 Welcome to the File-Sync documentation !
 
 # API
-The API
+The API is developped with Node.JS and express listening on port 3000 in local environment.
+The public folder contain the build of the front-end and is render on the route '/'.
+
 ## Routes list
+The router has the suffix '/api' for each routes.
 ```
 POST     C:\files
 PUT      C:\files\:uid\:fileId
