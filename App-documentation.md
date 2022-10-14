@@ -38,7 +38,7 @@ POST     C:\notifications
 
 
 ## Middlewares
-* **checkFileSize ** : Use to restrict uploaded file size
+* **checkFileSize** : Use to restrict uploaded file size
 * **ifFileExists ** : Verify that file doesn't exist before uploading
 * **calculateTotalUserFilesSize ** : Restrict total storage per users (max 5GB)
 
