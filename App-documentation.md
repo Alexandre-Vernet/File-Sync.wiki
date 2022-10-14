@@ -1,4 +1,4 @@
-Welcome to the File-Sync wiki!
+Welcome to the File-Sync documentation !
 
 # API
 ## Routes list
