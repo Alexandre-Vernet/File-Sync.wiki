@@ -38,9 +38,13 @@ POST     C:\notifications
 
 
 ## Middlewares
-* checkFileSize : Use to restrict uploaded file size
-* ifFileExists : Verify that file doesn't exist before uploading
-* calculateTotalUserFilesSize : Restrict total storage per users (max 5GB)
+* **checkFileSize **: Use to restrict uploaded file size
+* **ifFileExists **: Verify that file doesn't exist before uploading
+* **calculateTotalUserFilesSize **: Restrict total storage per users (max 5GB)
+
+### Users
+* **checkUserFormat **: After register, verify format to displayName, email and password.
+* **sendCustomVerificationEmail **: If `checkUserFormat` is ok, the back-end sent an email to the user to verify his identity.
 
 ## JWT
 * This app use JWT token to authenticate users. This token is sent on all routes '/files' and '/notification' and for edit or delete user. The JWT token is sent via header 'Authorization' with this form 'Bearer [token]'. In the middleware, the token is extract from this string and is verify to firebase. At this step, 2 possibilities : 
@@ -51,6 +55,3 @@ POST     C:\notifications
 
 ## Cronjob
 * Every day at 20:00 pm, older files (7 days) are automatically deleted.
-
-
-URI '/files' and '/notifications' are protected with a JWT middleware.
