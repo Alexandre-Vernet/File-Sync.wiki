@@ -15,10 +15,7 @@ DELETE   C:\users\:uid
 POST     C:\notifications
 ```
 
-
-## Middleware
-URI '/files' and '/notifications' are protected with a JWT middleware.
-
+## Routes
 ### File
 '/files'
 - POST '/' : Create a file in database
@@ -37,3 +34,13 @@ URI '/files' and '/notifications' are protected with a JWT middleware.
 - POST '/verify-email' : Send an email to user to verify his email
 - PUT '/:uid/' : Update a user (name, email, password)
 - DELETE '/:uid' : Delete a user from database
+
+
+
+## Middleware
+* checkFileSize : Use to restrict uploaded file size
+* ifFileExists : Verify that file doesn't exist before uploading
+* calculateTotalUserFilesSize : Restrict total storage per users (max 5GB)
+
+
+URI '/files' and '/notifications' are protected with a JWT middleware.
