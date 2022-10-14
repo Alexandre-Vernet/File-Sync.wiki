@@ -1,6 +1,7 @@
 Welcome to the File-Sync documentation !
 
 # API
+The API
 ## Routes list
 ```
 POST     C:\files
@@ -38,6 +39,7 @@ POST     C:\notifications
 
 
 ## Middlewares
+### Files
 * **checkFileSize** : Use to restrict uploaded file size
 * **ifFileExists** : Verify that file doesn't exist before uploading
 * **calculateTotalUserFilesSize** : Restrict total storage per users (max 5GB)
